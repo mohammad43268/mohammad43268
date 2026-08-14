@@ -1,86 +1,62 @@
-<!-- Sleek Dynamic Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:0e75b6&height=250&section=header&text=Mohammad%20Huzaifa&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Frontend%20Architect%20%7C%20Creative%20Developer&descAlignY=51&descAlign=50" width="100%" />
-
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Building+next-gen+web+experiences;Specializing+in+Frontend+Development;Mastering+Three.js+and+Electron;Based+in+India)](https://git.io/typing-svg)
+# Mohammad Huzaifa
+**Frontend Architect | CS Student | Aspiring SWE**
 
-<br><br>
-
-<!-- Profile Views & Socials -->
-[![Profile Views](https://komarev.com/ghpvc/?username=mohammad43268&label=Profile%20Views&color=0e75b6&style=for-the-badge)](https://github.com/mohammad43268)
-
-<br>
-
-<a href="https://linkedin.com/in/mohammad-huzaifa-359673344/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://instagram.com/md.huzaifa42" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://www.leetcode.com/mohammadhuaifa" target="_blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
-<a href="mailto:huzaifa2086@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-
-</div>
-
-<br>
-
----
-
-<div align="center">
-
-## 🌌 Featured Project: Zaforge
-
-> **Zaforge** is my primary focus right now. It represents my latest work in building seamless, high-performance web applications.
-
-<a href="https://zaforgevercelapp.vercel.app/" target="_blank">
-  <img src="https://img.shields.io/badge/Live_Project-Visit_Zaforge-0e75b6?style=for-the-badge&logo=vercel&logoColor=white&logoWidth=20" alt="Zaforge App" height="45"/>
-</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohammad-huzaifa-359673344/)
+[![Zaforge](https://img.shields.io/badge/Live_Project-Zaforge-0e75b6?style=flat-square&logo=vercel&logoColor=white)](https://zaforgevercelapp.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:huzaifa2086@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://www.leetcode.com/mohammadhuaifa)
 
 </div>
 
 ---
 
-<br>
+## 👨‍💻 About Me
 
-## ⚡ Tech Stack & Arsenal
+I am a Computer Science student and Frontend Developer focused on building high-performance web applications and preparing for international Software Engineering roles and programs like GSoC. I specialize in modern web technologies, C++, and Data Structures & Algorithms. 
 
-*Instead of mismatched logos, I use a unified skill-icon system for a cleaner, advanced aesthetic.*
+Currently, my primary engineering focus is **[Zaforge](https://zaforgevercelapp.vercel.app/)**, where I am applying advanced frontend architecture patterns. 
 
-### 🖥️ Frontend & Design
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,figma&theme=dark" />
-  </a>
-</p>
-
-### ⚙️ Backend & Databases
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,express,py,c,cpp,php,mongodb,mysql,postgres,redis&theme=dark" />
-  </a>
-</p>
-
-### 🛠️ Architecture, Tools & 3D
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,docker,kubernetes,electron,postman,blender,matlab,unreal&theme=dark" />
-  </a>
-</p>
-
-<br>
+* **🌱 Exploring:** Three.js, Electron.js, and STL.
+* **🎯 Goals:** Contributing to Open Source (GSoC) and tackling complex UI/UX challenges.
 
 ---
 
-## 📈 GitHub Analytics
+## 🛠️ Technical Expertise
+
+<table align="center" style="border: none; border-collapse: collapse;">
+  <tr style="border: none;">
+    <td align="center" style="border: none;"><b>Frontend Ecosystem</b></td>
+    <td align="center" style="border: none;"><b>Backend & Languages</b></td>
+    <td align="center" style="border: none;"><b>Architecture & 3D</b></td>
+  </tr>
+  <tr style="border: none;">
+    <td align="center" style="border: none; padding: 15px;">
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,html,css,figma&perline=4" alt="Frontend" />
+      </a>
+    </td>
+    <td align="center" style="border: none; padding: 15px;">
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=nodejs,express,cpp,c,py,mongodb,mysql&perline=4" alt="Backend" />
+      </a>
+    </td>
+    <td align="center" style="border: none; padding: 15px;">
+      <a href="https://skillicons.dev">
+        <img src="https://skillicons.dev/icons?i=git,docker,kubernetes,electron,blender,unreal&perline=4" alt="Tools" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📊 GitHub Overview
 
 <div align="center">
 
-[![Trophies](https://github-profile-trophy.vercel.app/?username=mohammad43268&theme=tokyonight&margin-w=15&no-frame=true&column=7)](https://github.com/ryo-ma/github-profile-trophy)
-
-<br><br>
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mohammad43268&show_icons=true&locale=en&theme=tokyonight&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=mohammad43268&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
-
-<br><br>
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mohammad43268&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mohammad43268&show_icons=true&locale=en&theme=transparent&hide_border=true&title_color=0e75b6&text_color=8b949e&icon_color=0e75b6)](https://github.com/mohammad43268)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=mohammad43268&show_icons=true&locale=en&layout=compact&theme=transparent&hide_border=true&title_color=0e75b6&text_color=8b949e)](https://github.com/mohammad43268)
 
 </div>
