@@ -3,16 +3,15 @@
 
 <div align="center">
 
-<!-- Typing SVG with updated colors -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=🚀+Building+next-gen+web+experiences;💻+Specializing+in+Frontend+Development;🌱+Currently+mastering+Three.js+%26+Electron;🌐+Based+in+India" alt="Typing SVG" />
-</a>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Building+next-gen+web+experiences;Specializing+in+Frontend+Development;Mastering+Three.js+and+Electron;Based+in+India)](https://git.io/typing-svg)
 
 <br><br>
 
-<!-- Profile Views & Socials in a clean block -->
-<img src="https://komarev.com/ghpvc/?username=mohammad43268&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
-<br><br>
+<!-- Profile Views & Socials -->
+[![Profile Views](https://komarev.com/ghpvc/?username=mohammad43268&label=Profile%20Views&color=0e75b6&style=for-the-badge)](https://github.com/mohammad43268)
+
+<br>
+
 <a href="https://linkedin.com/in/mohammad-huzaifa-359673344/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://instagram.com/md.huzaifa42" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="https://www.leetcode.com/mohammadhuaifa" target="_blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
@@ -73,26 +72,15 @@
 
 <div align="center">
 
-<!-- Trophies with Tokyonight theme -->
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=mohammad43268&theme=tokyonight&margin-w=15&no-frame=true&column=7" alt="Trophies" />
-</a>
+[![Trophies](https://github-profile-trophy.vercel.app/?username=mohammad43268&theme=tokyonight&margin-w=15&no-frame=true&column=7)](https://github.com/ryo-ma/github-profile-trophy)
 
 <br><br>
 
-<!-- Stats and Top Languages side-by-side using table for advanced layout -->
-<table align="center" style="border-collapse: collapse; border: none;">
-  <tr style="border: none;">
-    <td align="center" style="border: none;">
-      <img src="https://github-readme-stats.vercel.app/api?username=mohammad43268&show_icons=true&locale=en&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" height="190" />
-    </td>
-    <td align="center" style="border: none;">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mohammad43268&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" height="190" />
-    </td>
-  </tr>
-</table>
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mohammad43268&show_icons=true&locale=en&theme=tokyonight&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=mohammad43268&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
 
-<!-- Streak Card -->
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=mohammad43268&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+<br><br>
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mohammad43268&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
 </div>
