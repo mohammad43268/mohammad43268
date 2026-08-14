@@ -25,30 +25,30 @@ Currently, my primary engineering focus is **[Zaforge](https://zaforgevercelapp.
 
 ## 🛠️ Technical Expertise
 
-<table align="center" style="border: none; border-collapse: collapse;">
-  <tr style="border: none;">
-    <td align="center" style="border: none;"><b>Frontend Ecosystem</b></td>
-    <td align="center" style="border: none;"><b>Backend & Languages</b></td>
-    <td align="center" style="border: none;"><b>Architecture & 3D</b></td>
-  </tr>
-  <tr style="border: none;">
-    <td align="center" style="border: none; padding: 15px;">
-      <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,html,css,figma&perline=4" alt="Frontend" />
-      </a>
-    </td>
-    <td align="center" style="border: none; padding: 15px;">
-      <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=nodejs,express,cpp,c,py,mongodb,mysql&perline=4" alt="Backend" />
-      </a>
-    </td>
-    <td align="center" style="border: none; padding: 15px;">
-      <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=git,docker,kubernetes,electron,blender,unreal&perline=4" alt="Tools" />
-      </a>
-    </td>
-  </tr>
-</table>
+<div align="center">
+
+**Frontend Ecosystem**<br>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,html,css,figma" alt="Frontend Frameworks" />
+</a>
+
+<br><br>
+
+**Backend & Languages**<br>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,cpp,c,py,mongodb,mysql" alt="Backend Technologies" />
+</a>
+
+<br><br>
+
+**Architecture & 3D**<br>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=git,docker,kubernetes,electron,blender,unreal" alt="Tools & Architecture" />
+</a>
+
+</div>
+
+<br>
 
 ---
 
@@ -56,7 +56,7 @@ Currently, my primary engineering focus is **[Zaforge](https://zaforgevercelapp.
 
 <div align="center">
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mohammad43268&show_icons=true&locale=en&theme=transparent&hide_border=true&title_color=0e75b6&text_color=8b949e&icon_color=0e75b6)](https://github.com/mohammad43268)
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=mohammad43268&show_icons=true&locale=en&layout=compact&theme=transparent&hide_border=true&title_color=0e75b6&text_color=8b949e)](https://github.com/mohammad43268)
+<img src="https://github-readme-stats.vercel.app/api?username=mohammad43268&amp;show_icons=true&amp;locale=en&amp;bg_color=0D1117&amp;hide_border=true&amp;title_color=0e75b6&amp;text_color=c9d1d9&amp;icon_color=0e75b6" alt="GitHub Stats" height="170" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs?username=mohammad43268&amp;show_icons=true&amp;locale=en&amp;layout=compact&amp;bg_color=0D1117&amp;hide_border=true&amp;title_color=0e75b6&amp;text_color=c9d1d9" alt="Top Languages" height="170" />
 
 </div>
